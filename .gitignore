@@ -1,0 +1,9 @@
+# Obsidian local state (keep shared config, drop per-device state)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# OS / editor noise
+.DS_Store
+*.swp
