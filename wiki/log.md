@@ -18,3 +18,4 @@ append-only 기록입니다. 형식: `- YYYY-MM-DD [ingest|query|lint|setup] 설
 - 2026-12-16 ingest: 두 번째 레시피. 인스타그램 릴스(@youngs_recipe, 프랑스식 소갈비찜)를 raw/notes에 기록하고 wiki/recipes 페이지와 허브 목록을 갱신했다.
 - 2026-12-16 ingest: 세 번째 레시피. 인스타그램 릴스(@sunny_sallim, 들기름 무조림)를 raw/notes에 기록하고 wiki/recipes 페이지와 허브 목록을 갱신했다.
 - 2026-12-16 ingest: 네 번째 레시피. 인스타그램 릴스(@bobsil____, 크림 감자 닭다리살)를 raw/notes에 기록하고 wiki/recipes 페이지와 허브 목록을 갱신했다.
+- 2026-12-16 ingest: 다섯 번째 레시피. 칼렙이 공유한 카드 이미지(고단백 바나나 프로틴 브레드)를 raw/assets에 저장하고 텍스트 페이지에 임베드했다. 레시피 카드 이미지 스킬(recipe-card)을 만들어 앞으로 텍스트+카드 이미지로 등록하기로 했다.
