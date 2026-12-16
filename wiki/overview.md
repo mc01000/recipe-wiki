@@ -2,7 +2,7 @@
 title: overview
 type: overview
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 sources: []
 tags: []
 aliases: []
@@ -17,3 +17,4 @@ status: active
 
 - 2026-12-15 시작. 첫 레시피는 [[바베큐 폭립 with 바삭 치즈 감자]]다.
 - Markdown 파일이 원본이고, Muse 공간은 뷰어/거울이며, GitHub 비공개 저장소가 중심 저장소다. 맥북 Obsidian에서는 저장소를 clone해 볼트로 연다.
+- 2026-12-16 다름이네 레시피 총 정리본(PDF 24쪽) 수록 레시피 40종과 육수 활용 모음을 카테고리별로 등록했다. 목록은 [[레시피 위키]] 허브 참조.
