@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1754" viewBox="0 0 1240 1754" font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" role="img">
+<title>야키소바 소스 레시피 카드</title>
+<rect x="0" y="0" width="1240" height="1754" fill="#fdf6e3"/>
+<rect x="48" y="48" width="331" height="54" rx="27" fill="#fae0b2" stroke="#deba8a" stroke-width="2"/>
+<text x="76" y="86" font-size="30" font-weight="700" fill="#b25420">소스 · 양념 · 배합</text>
+<rect x="48" y="122" width="1144" height="233" rx="28" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
+<text x="620" y="214" font-size="58" font-weight="700" fill="#3e2a1c" text-anchor="middle">야키소바 소스</text>
+<text x="620" y="295" font-size="28" fill="#7a6048" text-anchor="middle">레시피 위키 레시피. 야키소바 소스 배합이다. 별칭: 굴소스 우스터 케첩 소스 배합.</text>
+<text x="620" y="335" font-size="28" fill="#7a6048" text-anchor="middle">굴소스·우스터 소스·토마토 케첩을 같은 양으로 섞는 구성만 기록한다.</text>
+<rect x="48" y="377" width="558" height="802" rx="24" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
+<text x="74" y="429" font-size="36" font-weight="700" fill="#b25420">준비 재료</text>
+<text x="74" y="471" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="471" font-size="30" fill="#3e2a1c">굴소스 · 4큰술</text>
+<text x="74" y="527" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="527" font-size="30" fill="#3e2a1c">우스터 소스 · 4큰술 (없으면</text>
+<text x="118" y="571" font-size="30" fill="#3e2a1c">일본식 돈까스 소스 대체 가능)</text>
+<text x="74" y="627" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="627" font-size="30" fill="#3e2a1c">토마토 케첩 · 4큰술</text>
+<text x="74" y="683" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="683" font-size="30" fill="#3e2a1c">간장 · 2큰술 (짜게 드시면 3큰술)</text>
+<text x="74" y="739" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="739" font-size="30" fill="#3e2a1c">미림 · 2큰술</text>
+<text x="74" y="795" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="795" font-size="30" fill="#3e2a1c">설탕 · 2큰술</text>
+<rect x="634" y="377" width="558" height="802" rx="24" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
+<text x="660" y="429" font-size="36" font-weight="700" fill="#b25420">만드는 법</text>
+<text x="660" y="471" font-size="30" font-weight="700" fill="#b25420">1.</text>
+<text x="701" y="471" font-size="30" fill="#3e2a1c">이미지에 조리 순서가 표기되어</text>
+<text x="701" y="515" font-size="30" fill="#3e2a1c">있지 않다. 위 재료를 섞는 것 외의</text>
+<text x="701" y="559" font-size="30" fill="#3e2a1c">과정은 기록하지 않는다.</text>
+<rect x="48" y="1201" width="558" height="505" rx="24" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
+<text x="74" y="1253" font-size="36" font-weight="700" fill="#b25420">조리 가이드</text>
+<text x="74" y="1293" font-size="28" font-weight="700" fill="#b25420">•</text>
+<text x="116" y="1293" font-size="28" fill="#3e2a1c">조리 단계의 시간·불 세기를</text>
+<text x="116" y="1334" font-size="28" fill="#3e2a1c">따르세요.</text>
+<rect x="634" y="1201" width="558" height="505" rx="24" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
+<text x="660" y="1253" font-size="36" font-weight="700" fill="#b25420">셰프의 꿀팁</text>
+<text x="660" y="1293" font-size="28" font-weight="700" fill="#b25420">✓</text>
+<text x="700" y="1293" font-size="28" fill="#3e2a1c">우스터 소스가 없으면 일본식 돈까스</text>
+<text x="700" y="1334" font-size="28" fill="#3e2a1c">소스로 대체할 수 있다.</text>
+<text x="660" y="1387" font-size="28" font-weight="700" fill="#b25420">✓</text>
+<text x="700" y="1387" font-size="28" fill="#3e2a1c">짜게 먹을 경우 간장은 3큰술로</text>
+<text x="700" y="1428" font-size="28" fill="#3e2a1c">늘린다.</text>
+</svg>

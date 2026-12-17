@@ -50,7 +50,7 @@ status: draft | active | stale
 2. 위키 페이지는 `wiki/recipes/제목.md`에 두고 frontmatter `type: recipe`로 표시한다. 재료 표, 조리 단계, 시간/온도 요약, 출처 링크, 태그(상황·조리법·주재료)를 담는다.
 3. 만들어 본 결과(맛, 시간, 분량 조절)는 해당 레시피 페이지 메모에 기록한다.
 4. 허브 [[레시피 위키]] 목록, `wiki/index.md`, `wiki/log.md`를 갱신한다.
-5. 카드 이미지를 함께 등록한다. 양식·생성·검증 규칙은 커스텀 스킬 `recipe-card`(~/workspace/custom-skills/recipe-card/)를 따른다. 이미지는 `raw/assets/YYYY-MM-DD-제목-카드.png`에 저장하고 페이지에 `![[파일명]]`으로 임베드한다.
+5. 카드 이미지를 함께 등록한다. 양식·생성·검증 규칙은 커스텀 스킬 `recipe-card`(~/workspace/custom-skills/recipe-card/)를 따른다. 카드 이미지는 SVG로 만들고(A4 비율 최소, 긴 레시피는 세로 확장, 글자 넘침 금지) `raw/assets/YYYY-MM-DD-제목-카드.svg`에 저장해 페이지에 `![[파일명.svg]]`으로 임베드한다. SVG는 텍스트 파일이라 GitHub 푸시에 함께 포함한다.
 6. 레시피 위키 공간에 동기화하고, GitHub 저장소에도 반영한다.
 
 ## 동기화 (Obsidian / GitHub)

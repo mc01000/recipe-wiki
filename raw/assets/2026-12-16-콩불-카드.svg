@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1754" viewBox="0 0 1240 1754" font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" role="img">
+<title>콩불 레시피 카드</title>
+<rect x="0" y="0" width="1240" height="1754" fill="#fdf6e3"/>
+<rect x="48" y="48" width="588" height="54" rx="27" fill="#fae0b2" stroke="#deba8a" stroke-width="2"/>
+<text x="76" y="86" font-size="30" font-weight="700" fill="#b25420">콩나물 · 돼지고기 · 앞다리살 · 매콤</text>
+<rect x="48" y="122" width="1144" height="233" rx="28" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
+<text x="620" y="214" font-size="58" font-weight="700" fill="#3e2a1c" text-anchor="middle">콩불</text>
+<text x="620" y="295" font-size="28" fill="#7a6048" text-anchor="middle">레시피 위키 레시피. 콩나물과 돼지고기 앞다리살로 만드는 콩불이다. 별칭: 콩나물</text>
+<text x="620" y="335" font-size="28" fill="#7a6048" text-anchor="middle">돼지고기 앞다리살 양념. 원본 이미지에 조리법은 없다.</text>
+<rect x="48" y="377" width="558" height="970" rx="24" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
+<text x="74" y="429" font-size="36" font-weight="700" fill="#b25420">준비 재료</text>
+<text x="74" y="471" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="471" font-size="30" fill="#3e2a1c">콩나물 · 300g</text>
+<text x="74" y="527" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="527" font-size="30" fill="#3e2a1c">돼지고기 앞다리살 · 500g</text>
+<text x="74" y="583" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="583" font-size="30" fill="#3e2a1c">양파 · 1개</text>
+<text x="74" y="639" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="639" font-size="30" fill="#3e2a1c">대파 · 1쪽</text>
+<text x="74" y="695" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="695" font-size="30" fill="#3e2a1c">고추장 · 2스푼</text>
+<text x="74" y="751" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="751" font-size="30" fill="#3e2a1c">고춧가루 · 2스푼</text>
+<text x="74" y="807" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="807" font-size="30" fill="#3e2a1c">진간장 · 4스푼</text>
+<text x="74" y="863" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="863" font-size="30" fill="#3e2a1c">설탕 · 1스푼</text>
+<text x="74" y="919" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="919" font-size="30" fill="#3e2a1c">다시다 · 반스푼 (또는 미원</text>
+<text x="118" y="963" font-size="30" fill="#3e2a1c">1/3스푼)</text>
+<text x="74" y="1019" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="1019" font-size="30" fill="#3e2a1c">다진마늘 · 2스푼</text>
+<text x="74" y="1075" font-size="30" font-weight="700" fill="#b25420">•</text>
+<text x="118" y="1075" font-size="30" fill="#3e2a1c">물 · 200ml</text>
+<rect x="634" y="377" width="558" height="970" rx="24" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
+<text x="660" y="429" font-size="36" font-weight="700" fill="#b25420">만드는 법</text>
+<text x="660" y="471" font-size="30" font-weight="700" fill="#b25420">1.</text>
+<text x="701" y="471" font-size="30" fill="#3e2a1c">이미지에 조리 순서가 표기되어</text>
+<text x="701" y="515" font-size="30" fill="#3e2a1c">있지 않다.</text>
+<rect x="48" y="1369" width="558" height="337" rx="24" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
+<text x="74" y="1421" font-size="36" font-weight="700" fill="#b25420">조리 가이드</text>
+<text x="74" y="1461" font-size="28" font-weight="700" fill="#b25420">•</text>
+<text x="116" y="1461" font-size="28" fill="#3e2a1c">조리 단계의 시간·불 세기를</text>
+<text x="116" y="1502" font-size="28" fill="#3e2a1c">따르세요.</text>
+<rect x="634" y="1369" width="558" height="337" rx="24" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
+<text x="660" y="1421" font-size="36" font-weight="700" fill="#b25420">셰프의 꿀팁</text>
+<text x="660" y="1461" font-size="28" font-weight="700" fill="#b25420">✓</text>
+<text x="700" y="1461" font-size="28" fill="#3e2a1c">다시다 반스푼 대신 미원 1/3스푼을</text>
+<text x="700" y="1502" font-size="28" fill="#3e2a1c">쓸 수 있다.</text>
+</svg>

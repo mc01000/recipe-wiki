@@ -16,7 +16,7 @@ status: active
 
 출처: [@_xinhann (한신희) 인스타그램 릴스](https://www.instagram.com/reel/Dg9w82CBotT/), 2026-12-15 게시.
 
-![[2026-12-16-바베큐-폭립-with-바삭-치즈-감자-카드.png]]
+![[2026-12-16-바베큐-폭립-with-바삭-치즈-감자-카드.svg]]
 
 ## 시간·온도 요약
 
