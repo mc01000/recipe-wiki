@@ -30,8 +30,8 @@
 <text x="74" y="955" font-size="26" font-weight="700" fill="#b25420">•</text>
 <text x="114" y="955" font-size="26" fill="#3e2a1c">시나몬 · 1/2tsp</text>
 <text x="74" y="1005" font-size="26" font-weight="700" fill="#b25420">•</text>
-<text x="114" y="1005" font-size="26" fill="#3e2a1c">올스파이스 (또는 믹스 스파이스) ·</text>
-<text x="114" y="1043" font-size="26" fill="#3e2a1c">1/2tsp</text>
+<text x="114" y="1005" font-size="26" fill="#3e2a1c">올스파이스 (또는 믹스 스파이스) · 1/</text>
+<text x="114" y="1043" font-size="26" fill="#3e2a1c">2tsp</text>
 <text x="74" y="1093" font-size="26" font-weight="700" fill="#b25420">•</text>
 <text x="114" y="1093" font-size="26" fill="#3e2a1c">강황 · 1tsp</text>
 <text x="74" y="1143" font-size="26" font-weight="700" fill="#b25420">•</text>
@@ -73,39 +73,36 @@
 <text x="660" y="467" font-size="26" font-weight="700" fill="#b25420">1.</text>
 <text x="700" y="467" font-size="26" fill="#3e2a1c">오븐 예열: 오븐을 210도로 예열한다.</text>
 <text x="660" y="517" font-size="26" font-weight="700" fill="#b25420">2.</text>
-<text x="700" y="517" font-size="26" fill="#3e2a1c">채소 갈아 물기 빼기:</text>
-<text x="700" y="555" font-size="26" fill="#3e2a1c">양파·파프리카·마늘·파슬리를 푸드</text>
-<text x="700" y="593" font-size="26" fill="#3e2a1c">프로세서로 짧게 갈거나 강판에 갈고,</text>
-<text x="700" y="631" font-size="26" fill="#3e2a1c">키친타월로 물기를 제거한다.</text>
+<text x="700" y="517" font-size="26" fill="#3e2a1c">채소 갈아 물기 빼기: 양파·파프리카·</text>
+<text x="700" y="555" font-size="26" fill="#3e2a1c">마늘·파슬리를 푸드 프로세서로 짧게</text>
+<text x="700" y="593" font-size="26" fill="#3e2a1c">갈거나 강판에 갈고, 키친타월로 물기를</text>
+<text x="700" y="631" font-size="26" fill="#3e2a1c">제거한다.</text>
 <text x="660" y="681" font-size="26" font-weight="700" fill="#b25420">3.</text>
 <text x="700" y="681" font-size="26" fill="#3e2a1c">고기 반죽 섞기: 물기 뺀 채소를 다진</text>
-<text x="700" y="719" font-size="26" fill="#3e2a1c">소고기와 향신료(큐민·고수</text>
-<text x="700" y="757" font-size="26" fill="#3e2a1c">가루·파프리카</text>
-<text x="700" y="795" font-size="26" fill="#3e2a1c">가루·시나몬·올스파이스·강황·소금·후추)와</text>
-<text x="700" y="833" font-size="26" fill="#3e2a1c">섞는다.</text>
-<text x="660" y="883" font-size="26" font-weight="700" fill="#b25420">4.</text>
-<text x="700" y="883" font-size="26" fill="#3e2a1c">팬에 펴고 칼집 내기: 오븐 팬에</text>
-<text x="700" y="921" font-size="26" fill="#3e2a1c">올리브유를 살짝 두르고 고기 반죽을</text>
-<text x="700" y="959" font-size="26" fill="#3e2a1c">평평하게 편 뒤 가로세로 칼집을 내 케밥</text>
-<text x="700" y="997" font-size="26" fill="#3e2a1c">모양을 만든다.</text>
-<text x="660" y="1047" font-size="26" font-weight="700" fill="#b25420">5.</text>
-<text x="700" y="1047" font-size="26" fill="#3e2a1c">굽기 (210도 15-20분): 210도에서</text>
-<text x="700" y="1085" font-size="26" fill="#3e2a1c">15-20분 굽고, 마지막 5분은</text>
-<text x="700" y="1123" font-size="26" fill="#3e2a1c">그릴/브로일 고온으로 윗면을 노릇하고</text>
-<text x="700" y="1161" font-size="26" fill="#3e2a1c">바삭하게 한다.</text>
-<text x="660" y="1211" font-size="26" font-weight="700" fill="#b25420">6.</text>
-<text x="700" y="1211" font-size="26" fill="#3e2a1c">수막 양파 샐러드:</text>
-<text x="700" y="1249" font-size="26" fill="#3e2a1c">적양파·토마토·오이·파슬리에</text>
-<text x="700" y="1287" font-size="26" fill="#3e2a1c">수막·레몬즙·올리브유·소금·후추를</text>
-<text x="700" y="1325" font-size="26" fill="#3e2a1c">넣어 섞는다.</text>
-<text x="660" y="1375" font-size="26" font-weight="700" fill="#b25420">7.</text>
-<text x="700" y="1375" font-size="26" fill="#3e2a1c">마늘 요거트 소스: 그릭요거트에 다진</text>
-<text x="700" y="1413" font-size="26" fill="#3e2a1c">마늘·레몬즙·민트와</text>
-<text x="700" y="1451" font-size="26" fill="#3e2a1c">파슬리·딜·소금·후추를 넣어</text>
-<text x="700" y="1489" font-size="26" fill="#3e2a1c">섞는다.</text>
-<text x="660" y="1539" font-size="26" font-weight="700" fill="#b25420">8.</text>
-<text x="700" y="1539" font-size="26" fill="#3e2a1c">내기: 플랫브레드나 밥과 함께 샐러드와</text>
-<text x="700" y="1577" font-size="26" fill="#3e2a1c">소스를 곁들여 낸다.</text>
+<text x="700" y="719" font-size="26" fill="#3e2a1c">소고기와 향신료(큐민·고수 가루·</text>
+<text x="700" y="757" font-size="26" fill="#3e2a1c">파프리카 가루·시나몬·올스파이스·</text>
+<text x="700" y="795" font-size="26" fill="#3e2a1c">강황·소금·후추)와 섞는다.</text>
+<text x="660" y="845" font-size="26" font-weight="700" fill="#b25420">4.</text>
+<text x="700" y="845" font-size="26" fill="#3e2a1c">팬에 펴고 칼집 내기: 오븐 팬에</text>
+<text x="700" y="883" font-size="26" fill="#3e2a1c">올리브유를 살짝 두르고 고기 반죽을</text>
+<text x="700" y="921" font-size="26" fill="#3e2a1c">평평하게 편 뒤 가로세로 칼집을 내 케밥</text>
+<text x="700" y="959" font-size="26" fill="#3e2a1c">모양을 만든다.</text>
+<text x="660" y="1009" font-size="26" font-weight="700" fill="#b25420">5.</text>
+<text x="700" y="1009" font-size="26" fill="#3e2a1c">굽기 (210도 15-20분): 210도에서</text>
+<text x="700" y="1047" font-size="26" fill="#3e2a1c">15-20분 굽고, 마지막 5분은 그릴/</text>
+<text x="700" y="1085" font-size="26" fill="#3e2a1c">브로일 고온으로 윗면을 노릇하고</text>
+<text x="700" y="1123" font-size="26" fill="#3e2a1c">바삭하게 한다.</text>
+<text x="660" y="1173" font-size="26" font-weight="700" fill="#b25420">6.</text>
+<text x="700" y="1173" font-size="26" fill="#3e2a1c">수막 양파 샐러드: 적양파·토마토·</text>
+<text x="700" y="1211" font-size="26" fill="#3e2a1c">오이·파슬리에 수막·레몬즙·</text>
+<text x="700" y="1249" font-size="26" fill="#3e2a1c">올리브유·소금·후추를 넣어 섞는다.</text>
+<text x="660" y="1299" font-size="26" font-weight="700" fill="#b25420">7.</text>
+<text x="700" y="1299" font-size="26" fill="#3e2a1c">마늘 요거트 소스: 그릭요거트에 다진</text>
+<text x="700" y="1337" font-size="26" fill="#3e2a1c">마늘·레몬즙·민트와 파슬리·딜·</text>
+<text x="700" y="1375" font-size="26" fill="#3e2a1c">소금·후추를 넣어 섞는다.</text>
+<text x="660" y="1425" font-size="26" font-weight="700" fill="#b25420">8.</text>
+<text x="700" y="1425" font-size="26" fill="#3e2a1c">내기: 플랫브레드나 밥과 함께 샐러드와</text>
+<text x="700" y="1463" font-size="26" fill="#3e2a1c">소스를 곁들여 낸다.</text>
 <rect x="48" y="2083" width="558" height="354" rx="24" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
 <text x="74" y="2135" font-size="36" font-weight="700" fill="#b25420">조리 가이드</text>
 <text x="74" y="2171" font-size="24" font-weight="700" fill="#b25420">•</text>
