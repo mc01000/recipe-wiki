@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="2422" viewBox="0 0 1240 2422" font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="2387" viewBox="0 0 1240 2387" font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" role="img">
 <title>고구마 에그타르트 레시피 카드</title>
-<rect x="0" y="0" width="1240" height="2422" fill="#fdf6e3"/>
+<rect x="0" y="0" width="1240" height="2387" fill="#fdf6e3"/>
 <rect x="48" y="48" width="648" height="54" rx="27" fill="#fae0b2" stroke="#deba8a" stroke-width="2"/>
 <text x="76" y="86" font-size="30" font-weight="700" fill="#b25420">베이킹 · 고구마 · 에그타르트 · 홈베이킹</text>
 <rect x="48" y="122" width="1144" height="233" rx="28" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
 <text x="620" y="214" font-size="58" font-weight="700" fill="#3e2a1c" text-anchor="middle">고구마 에그타르트</text>
 <text x="620" y="295" font-size="28" fill="#7a6048" text-anchor="middle">찐 호박고구마 반죽에 노른자·생크림 에그필링을 채워 두 번 나눠 굽는 6개 분량</text>
-<text x="620" y="335" font-size="28" fill="#7a6048" text-anchor="middle">베이킹. 캡션에 요리 이름이 없어 구성으로 보고 붙인 추정 이름이다.</text>
+<text x="620" y="335" font-size="28" fill="#7a6048" text-anchor="middle">베이킹. 요리 이름과 만드는 순서는 영상 화면 텍스트에서 확인했다.</text>
 <rect x="48" y="377" width="558" height="978" rx="24" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
 <text x="74" y="429" font-size="36" font-weight="700" fill="#b25420">준비 재료</text>
 <text x="74" y="467" font-size="28" font-weight="700" fill="#b25420">반죽 (6개 분량, 틀 36x23.9x3.8 · 1구</text>
@@ -40,33 +40,33 @@
 <rect x="634" y="377" width="558" height="978" rx="24" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
 <text x="660" y="429" font-size="36" font-weight="700" fill="#b25420">만드는 법</text>
 <text x="660" y="467" font-size="26" font-weight="700" fill="#b25420">1.</text>
-<text x="700" y="467" font-size="26" fill="#3e2a1c">고구마 준비: 호박고구마를 쪄서 껍질을</text>
-<text x="700" y="505" font-size="26" fill="#3e2a1c">벗겨 530g을 준비한다.</text>
-<text x="660" y="555" font-size="26" font-weight="700" fill="#b25420">2.</text>
-<text x="700" y="555" font-size="26" fill="#3e2a1c">반죽 만들기: 고구마에 실온 무염버터</text>
-<text x="700" y="593" font-size="26" fill="#3e2a1c">25g, 설탕 25g, 옥수수전분 30g, 소금</text>
-<text x="700" y="631" font-size="26" fill="#3e2a1c">1g을 섞어 반죽한다. 섞는 순서와 방법은</text>
-<text x="700" y="669" font-size="26" fill="#3e2a1c">원문에 표기가 없어 미확인이다.</text>
-<text x="660" y="719" font-size="26" font-weight="700" fill="#b25420">3.</text>
-<text x="700" y="719" font-size="26" fill="#3e2a1c">에그필링 만들기: 실온 노른자 75g,</text>
-<text x="700" y="757" font-size="26" fill="#3e2a1c">생크림 160g, 우유 120g, 설탕 45g,</text>
-<text x="700" y="795" font-size="26" fill="#3e2a1c">옥수수전분 4g, 소금 1g,</text>
-<text x="700" y="833" font-size="26" fill="#3e2a1c">바닐라익스트랙 3g을 섞는다. 섞는</text>
-<text x="700" y="871" font-size="26" fill="#3e2a1c">순서와 체 거르기 여부는 원문에 표기가</text>
-<text x="700" y="909" font-size="26" fill="#3e2a1c">없어 미확인이다.</text>
-<text x="660" y="959" font-size="26" font-weight="700" fill="#b25420">4.</text>
-<text x="700" y="959" font-size="26" fill="#3e2a1c">틀에 담기: 1구 9.2x6x3.5 틀 6개</text>
-<text x="700" y="997" font-size="26" fill="#3e2a1c">분량으로 반죽과 필링을 담는다. 개당</text>
-<text x="700" y="1035" font-size="26" fill="#3e2a1c">분배와 반죽을 펴는 방법은 원문에</text>
-<text x="700" y="1073" font-size="26" fill="#3e2a1c">표기가 없어 미확인이다.</text>
-<text x="660" y="1123" font-size="26" font-weight="700" fill="#b25420">5.</text>
-<text x="700" y="1123" font-size="26" fill="#3e2a1c">1차 굽기: 오븐 170도에서 10분 굽는다.</text>
-<text x="660" y="1173" font-size="26" font-weight="700" fill="#b25420">6.</text>
-<text x="700" y="1173" font-size="26" fill="#3e2a1c">2차 굽기: 오븐 170도에서 20분 더</text>
-<text x="700" y="1211" font-size="26" fill="#3e2a1c">굽는다. 1차 굽기와 2차 굽기 사이에</text>
-<text x="700" y="1249" font-size="26" fill="#3e2a1c">하는 작업은 원문에 표기가 없어</text>
-<text x="700" y="1287" font-size="26" fill="#3e2a1c">미확인이다.</text>
-<rect x="48" y="1377" width="558" height="997" rx="24" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
+<text x="700" y="467" font-size="26" fill="#3e2a1c">반죽 만들기: 찐 호박고구마 530g을</text>
+<text x="700" y="505" font-size="26" fill="#3e2a1c">으깨고 실온 무염버터 25g, 설탕 25g,</text>
+<text x="700" y="543" font-size="26" fill="#3e2a1c">체친 옥수수전분 30g, 소금 1g을 넣어</text>
+<text x="700" y="581" font-size="26" fill="#3e2a1c">손으로 주물주물 섞으며 잘 뭉친다.</text>
+<text x="660" y="631" font-size="26" font-weight="700" fill="#b25420">2.</text>
+<text x="700" y="631" font-size="26" fill="#3e2a1c">분할과 성형: 반죽을 98g씩 분할한다. 틀</text>
+<text x="700" y="669" font-size="26" fill="#3e2a1c">안에 녹인 버터나 오일을 얇게 바르고</text>
+<text x="700" y="707" font-size="26" fill="#3e2a1c">분할한 반죽을 넣어 타르트지 모양을</text>
+<text x="700" y="745" font-size="26" fill="#3e2a1c">잡는다.</text>
+<text x="660" y="795" font-size="26" font-weight="700" fill="#b25420">3.</text>
+<text x="700" y="795" font-size="26" fill="#3e2a1c">1차 굽기: 오븐 170도에서 10분 굽고</text>
+<text x="700" y="833" font-size="26" fill="#3e2a1c">잠시 대기한다.</text>
+<text x="660" y="883" font-size="26" font-weight="700" fill="#b25420">4.</text>
+<text x="700" y="883" font-size="26" fill="#3e2a1c">에그필링 만들기: 실온 노른자 75g에</text>
+<text x="700" y="921" font-size="26" fill="#3e2a1c">설탕 45g, 바닐라익스트랙 3g을 넣어 잘</text>
+<text x="700" y="959" font-size="26" fill="#3e2a1c">섞고 옥수수전분 4g, 실온 우유 120g,</text>
+<text x="700" y="997" font-size="26" fill="#3e2a1c">실온 생크림 160g을 섞은 뒤 체에 한 번</text>
+<text x="700" y="1035" font-size="26" fill="#3e2a1c">거른다.</text>
+<text x="660" y="1085" font-size="26" font-weight="700" fill="#b25420">5.</text>
+<text x="700" y="1085" font-size="26" fill="#3e2a1c">채우기와 2차 굽기: 에그필링을 고구마</text>
+<text x="700" y="1123" font-size="26" fill="#3e2a1c">타르트지에 80~90% 채우고 오븐</text>
+<text x="700" y="1161" font-size="26" fill="#3e2a1c">170도에서 20분 굽는다.</text>
+<text x="660" y="1211" font-size="26" font-weight="700" fill="#b25420">6.</text>
+<text x="700" y="1211" font-size="26" fill="#3e2a1c">식히기: 20분 정도 식힌 뒤 틀에서</text>
+<text x="700" y="1249" font-size="26" fill="#3e2a1c">분리한다. 냉장고에 넣어 차갑게 먹으면</text>
+<text x="700" y="1287" font-size="26" fill="#3e2a1c">맛있다.</text>
+<rect x="48" y="1377" width="558" height="962" rx="24" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
 <text x="74" y="1429" font-size="36" font-weight="700" fill="#b25420">조리 가이드</text>
 <text x="74" y="1465" font-size="24" font-weight="700" fill="#b25420">•</text>
 <text x="114" y="1465" font-size="24" fill="#3e2a1c">틀은 36x23.9x3.8, 1구 9.2x6x3.5, 6개</text>
@@ -91,14 +91,13 @@
 <text x="114" y="2015" font-size="24" fill="#3e2a1c">버터와 노른자, 생크림, 우유는 실온 상태로</text>
 <text x="114" y="2050" font-size="24" fill="#3e2a1c">쓴다.</text>
 <text x="74" y="2097" font-size="24" font-weight="700" fill="#b25420">•</text>
-<text x="114" y="2097" font-size="24" fill="#3e2a1c">만드는 순서는 캡션에 없고 댓글과 영상</text>
-<text x="114" y="2132" font-size="24" fill="#3e2a1c">자막·화면 텍스트를 도구로 확인하지</text>
-<text x="114" y="2167" font-size="24" fill="#3e2a1c">못했다. 반죽과 필링을 섞는 순서, 틀에 담는</text>
-<text x="114" y="2202" font-size="24" fill="#3e2a1c">방법, 1차와 2차 굽기 사이의 작업, 예열</text>
-<text x="114" y="2237" font-size="24" fill="#3e2a1c">여부와 시간, 식히는 방법은 미확인이다.</text>
-<text x="114" y="2272" font-size="24" fill="#3e2a1c">상세 레시피는 작성자가 댓글 신청자에게</text>
-<text x="114" y="2307" font-size="24" fill="#3e2a1c">DM으로 보내는 방식이다.</text>
-<rect x="634" y="1377" width="558" height="997" rx="24" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
+<text x="114" y="2097" font-size="24" fill="#3e2a1c">재료와 굽기 조건은 캡션에서, 만드는</text>
+<text x="114" y="2132" font-size="24" fill="#3e2a1c">순서는 영상 화면 텍스트에서 확인했다.</text>
+<text x="114" y="2167" font-size="24" fill="#3e2a1c">예열 여부와 시간은 캡션과 화면 텍스트에</text>
+<text x="114" y="2202" font-size="24" fill="#3e2a1c">표기가 없어 미확인이다. 상세 레시피</text>
+<text x="114" y="2237" font-size="24" fill="#3e2a1c">풀영상은 작성자가 댓글 신청자에게</text>
+<text x="114" y="2272" font-size="24" fill="#3e2a1c">DM으로 보내는 방식이다.</text>
+<rect x="634" y="1377" width="558" height="962" rx="24" fill="#fffcf4" stroke="#deba8a" stroke-width="3"/>
 <text x="660" y="1429" font-size="36" font-weight="700" fill="#b25420">셰프의 꿀팁</text>
 <text x="660" y="1465" font-size="24" font-weight="700" fill="#b25420">✓</text>
 <text x="700" y="1465" font-size="24" fill="#3e2a1c">호박고구마를 쪄서 쓰면 반죽 되기가 기준과</text>
